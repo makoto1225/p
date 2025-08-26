@@ -1,0 +1,142 @@
+html{
+    scroll-behavior: smooth;
+}
+
+
+
+
+header,nav,ul,li,a{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: #ccc;
+    font-family: "Zen Maru Gothic", serif;
+}
+
+
+.main-visual{
+    margin: 0px auto;
+    padding-top: 60px;
+    text-align: center;
+    max-width: 1200px;
+    width: 100%;
+}
+img{
+    width: 80%;
+    aspect-ratio: 16/9;
+    object-fit: cover;
+    border-radius: 50px;
+}
+h1{
+    font-size: 100px;
+    color: #000000;
+    line-height: 1.2;
+    margin: 0;
+    margin-top: 1.2;
+}
+.favorite{
+    padding-top: 80px;
+    text-align: center;
+    h2{
+        font-size: 32px;
+        color: #333;
+
+    }
+
+}
+.favorite-item{
+    width: 100%;
+    text-align: left;
+    img{
+        width: 100%;
+        aspect-ratio: 16/9;
+        object-fit: cover;
+        border-radius: 16px;
+
+    }
+}
+h3{
+    font-size: 24px;
+    color: #333;
+}
+.favorite-contect{
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 40px;
+}
+.gallery{
+    width: 100%;
+    padding-top: 120px;
+    text-align: center;
+h2{
+    font-size: 48px;
+    color: #000000;
+}   
+.gallery-content{
+    margin-top: 120px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+} 
+.gallery-item{
+    display: flex;
+    gap: 4%;
+    align-items: end;
+    img{
+        width: 48%;
+    }
+    .img-1{
+        width: 60%;
+    }
+    .img-2{
+        width: 20%;
+    }
+    .gallery-items.last{
+        justify-content: center;
+    }
+}
+}
+footer{
+    text-align: center;
+    width: 90%;
+    padding: 40px;
+    height: 40px;
+}
+header{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+.header-logo{
+    width: 55px;
+    aspect-ratio: 1;
+    object-fit: contain;  
+}
+
+ul{
+    display: flex;
+    gap: 24px;
+    padding: 24px 40px;
+    background: #000000;
+    border-radius: 80px;
+    li{
+        list-style: none;
+    }
+}
+a{
+    color:#ccc;
+    font-weight: 700;
+    text-decoration: none;
+    font-size: 20px;
+}
